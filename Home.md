@@ -9,7 +9,9 @@
 # How do I use this?
 Check the usage page.
 # Diagrams
+### UML diagram
 ![UML Diagram](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/diagrams/UML.png)
+### Sequence diagram
 ![Sequence Diagram](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/diagrams/sequence.png)
 # Weekly plan:
 - [x] Finish the filters.  
