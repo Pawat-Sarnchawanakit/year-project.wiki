@@ -26,3 +26,15 @@ The story telling tab tells the user the story of the data such as what depth ha
 You may choose the graph you want to view by selecting the combo box on the bottom left which will display a preset graph, except for the scatter plot which will display the scatter plot based on the attributes you selected on the combo boxes on the right.  
 The right also contains descriptive statistics of that attribute as well as the correlation between the two attributes.  
 # Graph Tab
+![Storytelling Tab](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/screenshots/graph.png)
+In the graph tab, you will see a graph.  
+You can change the type of the graph displayed by using the combo box at the bottom.  
+Using the graph other than the default one is very resource intensive and may crash your system if it is configured poorly.  
+# Tree Tab
+![Storytelling Tab](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/screenshots/tree.png)
+In the tree tab, you will see the root node named "Game" with the class name of "Datamodel".  
+You can right click a node to open a context menu.  
+The context menu will have two options:
+- Add: this will add a new node as the children of the selected node, it will prompt you to enter the new node's name.  
+- Destroy: this will destroy the selected node (and its descendants). Removing the root node isn't allowed and will show a message box saying you aren't allowed to do that.  
+The predicted class name of the node will be on the right under the column which says "Predicted ClassName"  
