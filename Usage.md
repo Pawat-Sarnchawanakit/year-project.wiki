@@ -1,5 +1,5 @@
 # Video Tutorial
-[![Tutorial Video](http://img.youtube.com/vi/AZeCYNv1JEA/0.jpg)](http://www.youtube.com/watch?v=AZeCYNv1JEA "Tutorial Video")
+[![Tutorial Video](http://img.youtube.com/vi/Bf5rgvpJhC8/0.jpg)](http://www.youtube.com/watch?v=Bf5rgvpJhC8 "Tutorial Video")
 # Chart Tab
 In the chart tab you will be greeted with a screen that looks like this:  
 ![Chart Tab](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/screenshots/chart.png)
