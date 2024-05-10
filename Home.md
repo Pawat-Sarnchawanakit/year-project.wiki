@@ -8,6 +8,9 @@
 7. Run the application: `$ python main.py`  
 # How do I use this?
 Check the usage page.
+# Diagrams
+![UML Diagram](./diagrams/UML.png)
+![Sequence Diagram](./diagrams/sequence.png)
 # Weekly plan:
 - [x] Finish the filters.  
 - [x] Finish the graph tab.  
