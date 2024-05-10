@@ -22,6 +22,7 @@ You may add custom sources by putting them in the `data_set` folder and restarti
 The source must be in JSON, see the given sources for examples.  
 # Storytelling Tab
 The story telling tab tells the user the story of the data such as what depth have the highest number of instances and what class they are as well as its distribution, the correlation between class name and name, and the distribution of the length of the name.  
+![Storytelling Tab](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/screenshots/story.png)
 You may choose the graph you want to view by selecting the combo box on the bottom left which will display a preset graph, except for the scatter plot which will display the scatter plot based on the attributes you selected on the combo boxes on the right.  
 The right also contains descriptive statistics of that attribute as well as the correlation between the two attributes.  
 # Graph Tab
