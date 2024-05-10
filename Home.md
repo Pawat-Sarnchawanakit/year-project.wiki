@@ -9,8 +9,8 @@
 # How do I use this?
 Check the usage page.
 # Diagrams
-![UML Diagram](./diagrams/UML.png)
-![Sequence Diagram](./diagrams/sequence.png)
+![UML Diagram](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/diagrams/UML.png)
+![Sequence Diagram](https://github.com/Pawat-Sarnchawanakit/year-project/blob/master/diagrams/sequence.png)
 # Weekly plan:
 - [x] Finish the filters.  
 - [x] Finish the graph tab.  
